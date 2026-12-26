@@ -15,13 +15,20 @@
       <h1>Sofia's Projects</h1>
       <!-- (˵ •̀ ᴗ •́ ˵ ) ✧ -->
       <nav>
-        <button onclick="location.href='https://cosmcif.github.io/'">Home</button>
-        <button>Projects</button>
-        <button onclick="location.href='https://cosmcif.github.io/music.html'">Music</button>
-        <button onclick="location.href='https://cosmcif.github.io/cookbook.html'">Cookbook</button>
-        <button onclick="location.href='https://cosmcif.github.io/whoami.html'">About me</button>
-        <button onclick="window.open('files/datrisofia_cv.pdf', '_blank')"
-          download="files/datrisofia_cv.pdf">CV</button>
+        <a class="button" href="index.html">Home</a>
+        <a class="button" href="#">Projects</a>
+        <div class="dropdown">
+          <a href="stuff.html">Stuff ▾</a>
+          <div class="menu">
+            <a href="blog.html">Blog</a>
+            <a href="cookbook.html">Cookbook</a>
+            <a href="music.html">Music</a>
+            <a href="makeup.html">Make up</a>
+            <a href="playground.html">JS Playground</a>
+          </div>
+        </div>
+        <a class="button" href="whoami.html">About me</a>
+        <a class="button" href="files/datrisofia_cv.pdf" target="_blank">CV</a>
       </nav>
     </header>
     <main>
@@ -32,11 +39,10 @@
           <p>Click any of the buttons below to see other projects.
           </p>
           <nav>
-            <button onclick="location.href='https://cosmcif.github.io/highschool.html'">High School Projects
-              [6]</button>
-            <button onclick="location.href='https://cosmcif.github.io/graveyard.html'">Graveyard [4]</button>
-            <button onclick="location.href='https://github.com/cosmcif'">GitHub</button>
-            <button onclick="location.href='https://cosmcif.itch.io/'">Itch.io</button>
+            <a class="button" href="highschool.html">High School Projects [6]</a>
+            <a class="button" href="graveyard.html">Graveyard [4]</a>
+            <a class="button" href="https://github.com/cosmcif" target="_blank">GitHub</a>
+            <a class="button" href="https://cosmcif.itch.io" target="_blank">Itch.io</a>
           </nav>
         </div>
       </div>
@@ -110,16 +116,19 @@
             <span>
               <h3>About the project</h3>
               <p>
-                Our group of 4 people was tasked with building a VR experience around a fully animated and textured human avatar placed
+                Our group of 4 people was tasked with building a VR experience around a fully animated and textured
+                human avatar placed
                 in an immersive virtual environment. This involved integrating a parametric avatar with motion
-                sequences, giving it a realistic appearance through textures, shading, and lighting, and letting users interact
+                sequences, giving it a realistic appearance through textures, shading, and lighting, and letting users
+                interact
                 with it via VR controllers. We used <strong>SMPL-X</strong> as the underlying body model,
-                <strong>TADA</strong> for texture and shading generation, and the <strong>AIST++ dataset</strong> for the dance motions.
+                <strong>TADA</strong> for texture and shading generation, and the <strong>AIST++ dataset</strong> for
+                the dance motions.
               </p>
-<br>
+              <br>
               <div style="display:flex;justify-content:center;align-items:center;">
-                        <video src="files/ddvr.mp4" width="560" height="315" controls></video>
-                    </div>
+                <video src="files/ddvr.mp4" width="560" height="315" controls></video>
+              </div>
               <h3>Why a rhythm game?</h3>
               <p>
                 We built <strong>Dance Dance VRevolution</strong>, a VR rhythm game inspired by the classic Dance Dance
@@ -141,7 +150,7 @@
                 [1] Relightable Gaussian Codec Avatars, Saito et al., CVPR 2024 <br>
                 [2] Expressive Body Capture:3D Hands, Face, and Body from a Single Image (SMPL-X)
               </p>
-              
+
             </span>
         </div>
       </div>
@@ -309,12 +318,26 @@
 
         </div>
       </div>
+      <div class="garden">
+        <span class="flower head" data-name="Hibiscus - with plumeria, my fav summer flower!" tabindex="0"><img
+            src="pics/hibiscus.png" alt="Hibiscus"></span>
+        <span class="flower" data-name="Iris - my fav flower!" tabindex="0"><img src="pics/iris.png" alt="Iris"></span>
+        <span class="flower" data-name="Rose - I love especially dusty pink and red roses" tabindex="0"><img
+            src="pics/rose.png" alt="Rose"></span>
+        <span class="flower" data-name="Orchid - they're so pretty in arrangements but I'd never want a potted plant"
+          tabindex="0"><img src="pics/orchid.png" alt="Orchid"></span>
+        <span class="flower" data-name="Lily - they're just so beautiful!" tabindex="0"><img src="pics/lily.png"
+            alt="Lily"></span>
+        <span class="flower head" data-name="Plumeria - with hibiscus, my fav summer flower!" tabindex="0"><img
+            src="pics/plumeria.png" alt="Plumeria"></span>
+      </div>
       <div class="centered">
         <img src="pics/puff.gif"><span>Made by <a href="mailto:datrisof@gmail.com">sofi</a></span>
         <img src="pics/puff.gif">
         <br>
         <a href="https://pixelsea.neocities.org/" target="_blank"><img src="pics/pixelsea-badge.gif"></a>
         <a href="https://textures.neocities.org/" target="_blank"><img src="pics/textown-badge.gif"></a>
+        <img src="pics/javascriptfree.gif">
       </div>
     </main>
   </div>

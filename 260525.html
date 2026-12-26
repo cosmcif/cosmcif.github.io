@@ -14,13 +14,20 @@
         <header>
             <h1>Sofia's video player</h1>
             <nav>
-                <button onclick="location.href='https://cosmcif.github.io/'">Home</button>
-                <button onclick="location.href='https://cosmcif.github.io/projects.html'">Projects</button>
-                <button onclick="location.href='https://cosmcif.github.io/music.html'">Music</button>
-                <button onclick="location.href='https://cosmcif.github.io/cookbook.html'">Cookbook</button>
-                <button onclick="location.href='https://cosmcif.github.io/whoami.html'">About me</button>
-                <button onclick="window.open('files/datrisofia_cv.pdf', '_blank')"
-                    download="files/datrisofia_cv.pdf">CV</button>
+                <a class="button" href="index.html">Home</a>
+                <a class="button" href="projects.html">Projects</a>
+                <div class="dropdown">
+                    <a href="stuff.html">Stuff ▾</a>
+                    <div class="menu">
+                        <a href="blog.html">Blog</a>
+                        <a href="cookbook.html">Cookbook</a>
+                        <a href="music.html">Music</a>
+                        <a href="makeup.html">Make up</a>
+                        <a href="playground.html">JS Playground</a>
+                    </div>
+                </div>
+                <a class="button" href="whoami.html">About me</a>
+                <a class="button" href="files/datrisofia_cv.pdf" target="_blank">CV</a>
             </nav>
         </header>
         <main>
@@ -32,7 +39,7 @@
                         <span class="date">May 26th, 2025</span>
                     </h2>
 
-                    <a href="https://cosmcif.github.io/#260525">Go back to the homepage.</a>
+                    <a href="https://cosmcif.github.io/blog.html#260525">Go back to the homepage.</a>
 
                     <br><br>
                     <div style="display:flex;justify-content:center;align-items:center;">
@@ -41,12 +48,28 @@
                 </div>
             </div>
         </main>
+        <div class="garden">
+            <span class="flower head" data-name="Hibiscus - with plumeria, my fav summer flower!" tabindex="0"><img
+                    src="pics/hibiscus.png" alt="Hibiscus"></span>
+            <span class="flower" data-name="Iris - my fav flower!" tabindex="0"><img src="pics/iris.png"
+                    alt="Iris"></span>
+            <span class="flower" data-name="Rose - I love especially dusty pink and red roses" tabindex="0"><img
+                    src="pics/rose.png" alt="Rose"></span>
+            <span class="flower"
+                data-name="Orchid - they're so pretty in arrangements but I'd never want a potted plant"
+                tabindex="0"><img src="pics/orchid.png" alt="Orchid"></span>
+            <span class="flower" data-name="Lily - they're just so beautiful!" tabindex="0"><img src="pics/lily.png"
+                    alt="Lily"></span>
+            <span class="flower head" data-name="Plumeria - with hibiscus, my fav summer flower!" tabindex="0"><img
+                    src="pics/plumeria.png" alt="Plumeria"></span>
+        </div>
         <div class="centered">
             <img src="pics/puff.gif"><span>Made by <a href="mailto:datrisof@gmail.com">sofi</a></span>
             <img src="pics/puff.gif">
             <br>
             <a href="https://pixelsea.neocities.org/" target="_blank"><img src="pics/pixelsea-badge.gif"></a>
             <a href="https://textures.neocities.org/" target="_blank"><img src="pics/textown-badge.gif"></a>
+            <img src="pics/javascriptfree.gif">
         </div>
     </div>
 
